@@ -19,7 +19,8 @@ print(f(a, b))
 ```
 
 ## Output
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c0c3ff70-ced5-4cc5-a9b5-2665b10fb357" />
+<img width="1267" height="671" alt="{4084F777-D410-4AA7-A2D8-439CDFFD226A}" src="https://github.com/user-attachments/assets/b64874f2-7bb5-4d60-a428-6bbe0bd0db84" />
+
 
 ## Result
 The Python program to add two numbers using a lambda function was executed successfully and the output was verified.
