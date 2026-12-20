@@ -41,7 +41,7 @@ for i in range(n):
 ```
 
 ## Sample Output
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0dbf31bd-a8a2-4482-aba7-ae9b317e02b5" />
+<img width="1269" height="675" alt="{B04A60E0-E613-45B6-AA79-394677632398}" src="https://github.com/user-attachments/assets/91e9e6f3-b8eb-45fd-8e43-19df6f5e1bbd" />
 
 ## Result
 The Python program to generate Pascal's Triangle for the given number of rows was executed successfully and the output was verified.
