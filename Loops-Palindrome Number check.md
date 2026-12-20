@@ -32,7 +32,8 @@ else:
 ```
 
 ## Output
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/032f550c-4d58-4994-a7e9-74d760c983f0" />
+<img width="1268" height="675" alt="{8576B1DE-AAA4-460F-AEF1-9545F11AA030}" src="https://github.com/user-attachments/assets/a1eca436-7076-4c78-94dd-a4a77c58b15c" />
+
 
 ## Result
 The Python program to check whether a given number is a palindrome using loops was executed successfully and the output was verified.
