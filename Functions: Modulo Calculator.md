@@ -22,7 +22,8 @@ result(a, b)
 ```
 
 ## Output
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d146996d-6df3-4317-84b7-10920f287021" />
+<img width="1917" height="1023" alt="{89D3443C-41E8-4E8C-9B3B-D0CEE09B6EE2}" src="https://github.com/user-attachments/assets/acc8a7e1-175a-41a4-8ff2-72a110c9f378" />
+
 
 ## Result
 The Python program to find the modulo of two numbers using a function was executed successfully and the output was verified.
